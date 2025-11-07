@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+Data/
+ERA5/
+geckodriver/
+geoids/
+GNSS/
+Map/
+outliers/
+Paper/
+PWV/
+Radiosonde/
+Rainfall/
+References/
+Reine/
+Results/
+Synoptic/
